@@ -24,11 +24,11 @@ author_profile: true
 ## Submitted/In Review
 
 - Avakumovic, V., Kompas, T., **Alastrué de Asenjo, E.**, Li, C., & Ha, P. V. (in review). The Unequal Burden of Global Warming: Cross-Country Heat-Stress Economic Damages to Labor Productivity, Agricultural Yields, and Heat-Related Mortality.
+- Bellomo, K., Cyr, F., **Alastrué de Asenjo, E.**, et al. (in review). Global Impacts and Risks of a Weakened AMOC in Projections of Future Anthropogenic Climate Change. Chapter 5 of the JPI *AMOC in Focus* assessment report.
 - Clark, S., King, A. D., Brown, J. R., Cassidy, L. J., **Alastrué de Asenjo, E.**, & Ziehn, T. (in review). The reversibility of local and regional temperature extremes in CDRMIP. ESS Open Archive Eprints, 071, 27388.
   
 ## In Preparation
 
 - **Alastrué de Asenjo, E.**, Borchert, L. F., Sillmann, J., & Baehr, J. (in prep.). Changing past influence of interannual AMOC variability on European cold extremes.
 - **Alastrué de Asenjo, E.**, Baehr, J., & Barkhordarian, A. (in prep.). Anthropogenic greenhouse gases emerging as a necessary cause for interannual AMOC weakenings.
-- Bellomo, K., Cyr, F., **Alastrué de Asenjo, E.**, et al. (in prep.). Global Impacts and Risks of a Weakened AMOC in Projections of Future Anthropogenic Climate Change. Chapter 5 of the JPI *AMOC in Focus* assessment report.
 - Hansen, J., **Alastrué de Asenjo, E.**, Schaumann, F., & Baehr, J. (in prep.). Assessing the effect of AMOC-induced temperature patterns on the global social cost of carbon.
